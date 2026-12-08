@@ -1,0 +1,97 @@
+/* Center calculator on the page */
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #e8b4f8;
+    font-family: Arial, sans-serif;
+}
+
+/* Calculator container */
+.calculator {
+    width: 320px;
+    padding: 20px;
+
+    background-color: #17121c;
+    border-radius: 15px;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+}
+
+/* Display area */
+.display {
+    height: 70px;
+    margin-bottom: 15px;
+    padding: 0 15px;
+
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+    background-color: #f8eafa;
+    border-radius: 10px;
+
+    font-size: 32px;
+    color: #17121c;
+
+    box-sizing: border-box;
+}
+
+/* CSS Grid for buttons */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+/* Button design */
+button {
+    height: 60px;
+
+    border: none;
+    border-radius: 10px;
+
+    background-color: #3a2a44;
+    color: white;
+
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* Hover effect */
+button:hover {
+    opacity: 0.8;
+}
+
+/* Operator buttons */
+.operator {
+    background-color: #8e44ad;
+    color: white;
+}
+
+/* Clear button */
+.clear {
+    background-color: #e75480;
+    color: white;
+}
+
+/* Equals button */
+.equals {
+    background-color: #c44b9b;
+    color: white;
+}
+
+/* Decimal button */
+.decimal {
+    background-color: #3a2a44;
+    color: white;
+}
+
+/* Make zero button span two columns */
+.zero {
+    grid-column: span 2;
+}
